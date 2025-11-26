@@ -1,0 +1,21 @@
+{
+  "name": "donation",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "directories": {
+    "lib": "lib"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "bootstrap": "^5.3.3",
+    "favicon": "^0.0.2",
+    "jquery": "^3.7.1",
+    "qrcode": "^1.5.4"
+  }
+}
